@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47f4edf0d4a30d9468004fd55bc3ab4e, type: 3}
+  m_Name: ability-enm-beam-1
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectileAbilityDef
+  abilityId: 
+  displayName: 
+  icon: {fileID: 21300000, guid: a83c48862a9ad7848a0548cf33e6d02a, type: 3}
+  cooldown: 2
+  targetingType: 0
+  targetingDefinition: {fileID: 11400000, guid: ba8fa3baceef7b24e83e56dc8546834b,
+    type: 2}
+  effectData:
+  - statusEffect: {fileID: 11400000, guid: 8b8d19cccfe385d4e97b639185769354, type: 2}
+    baseAmount: 10
+    baseOverTimeAmount: 1
+    duration: 2
+    interval: 1
+  MainAnimationState: attack-1
+  MainFXPrefab: {fileID: 5599717751194728857, guid: aa0d205d9e772c64a94ffbaf8fa9e380,
+    type: 3}
+  location: 0
+  AttackToTarget: 0
+  pickupPrefab: {fileID: 0}
+  ProjectilePrefab: {fileID: 2769055215959629988, guid: 2c1d754c22fbcbd4fafd84d9d9e0e71a,
+    type: 3}
+  ShootDelay: 0.2
+  speed: 0
+  HitAreaEffect: {fileID: 0}

@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e18dcf8622b35c34cabf5b8da81f0702, type: 3}
+  m_Name: action-fireball-enm-1
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectileAction
+  projectilePrefab: {fileID: 8482461508399498082, guid: ed17de37d8429a84a876023975be2f9d,
+    type: 3}
+  speed: 15
+  damage: 2
